@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense & Budget Visualizer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <h1>Expense & Budget Visualizer</h1>
+
+        </header>
+
+        <section class="balance">
+
+            <h2>Total Balance</h2>
+
+            <h1 id="balance">Rp 65.000</h1>
+
+        </section>
+
+        <section class="form">
+
+            <h2>Add Transaction</h2>
+
+            <form>
+
+                <label>Item Name</label>
+
+                <br>
+
+                <input type="text" id="itemName" placeholder="Enter item name">
+
+                <br><br>
+
+                <label>Amount</label>
+
+                <br>
+
+                <input type="number" id="amount" placeholder="Enter amount">
+
+                <br><br>
+
+                <label>Category</label>
+
+                <br>
+
+                <select id="category">
+
+                    <option value="">Choose Category</option>
+
+                    <option>Food</option>
+
+                    <option>Transport</option>
+
+                    <option>Fun</option>
+
+                </select>
+
+                <br><br>
+
+                <button type="submit">
+
+                    Add Transaction
+
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="transactions">
+
+            <h2>Transactions</h2>
+
+            <div id="transactionList">
+
+            </div>
+
+        </section>
+
+        <section class="chart">
+
+            <h2>Expense Chart</h2>
+
+            <canvas id="expenseChart"></canvas>
+
+        </section>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
